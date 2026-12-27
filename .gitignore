@@ -1,0 +1,25 @@
+# Baixado ou criado pelo instalador
+node_modules/
+ferramentas/
+analise/.venv/
+instalado.ok
+
+# Resultados e registros locais (podem ter caminhos do seu computador)
+execucoes/
+registros/
+acestep.log
+*.tmp
+*.part
+backup-*/
+*.bak
+
+# Áudio nunca entra no repositório: referências podem ter dono
+referencias/*
+!referencias/COLOQUE-AQUI.txt
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+__pycache__/
+*.pyc

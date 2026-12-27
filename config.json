@@ -1,0 +1,13 @@
+{
+  "pasta_acestep": "../ACE-Step-1.5",
+  "porta_acestep": 8001,
+  "url_ollama": "http://127.0.0.1:11434",
+  "modelo_diretor": "qwen3.5:9b",
+  "modelo_dit": "acestep-v15-turbo",
+  "modelo_lm": "acestep-5Hz-lm-0.6B",
+  "usar_lm": true,
+  "passos": 8,
+  "tempo_maximo_por_musica_min": 30,
+  "tempo_maximo_inicio_min": 180,
+  "teto_copia": 0.75
+}

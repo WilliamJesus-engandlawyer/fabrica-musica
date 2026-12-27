@@ -1,0 +1,48 @@
+﻿FÁBRICA DE MÚSICA
+=================
+
+COMO COMEÇAR
+1. Clique com o botão direito no .zip > "Extrair tudo" e extraia em C:\
+   Deve ficar C:\FabricaMusica. Não rode de dentro do zip.
+2. Dê dois cliques em ABRIR-FABRICA.bat.
+   - Se o Windows mostrar "O Windows protegeu o computador", é porque o arquivo
+     veio da internet: clique em "Mais informações" > "Executar assim mesmo".
+3. Na primeira vez ele instala e baixa tudo (perto de 30 GB, pode levar horas).
+   Se cair a internet, é só abrir de novo: o que já veio não é baixado outra vez.
+4. No menu, faça primeiro a opção 4 (teste de funcionamento).
+5. Depois use a opção 1 para criar música.
+
+ANTES DE INSTALAR
+- Driver da NVIDIA atualizado.
+- Windows 10 atualizado (versão 22H2).
+- Uns 40 GB livres no disco C.
+- De preferência 16 GB de RAM ou mais.
+- Feche jogos e programas pesados enquanto gera.
+
+ONDE FICAM AS COISAS
+- referencias\   coloque aqui de 0 a 5 músicas (wav, mp3, flac, ogg)
+- execucoes\     cada música que você criar; a escolhida vira FINAL.wav
+- C:\ACE-Step-1.5   o gerador de música (instalado ao lado desta pasta)
+
+PALAVRAS QUE APARECEM
+- BPM: a velocidade da música (batidas por minuto).
+- Tom: o "centro" das notas; menor costuma soar triste, maior, alegre.
+- Compasso: de quantas em quantas batidas a contagem recomeça.
+- Seed: número que permite repetir a mesma geração.
+- VRAM: memória da placa de vídeo.
+
+SE DER PROBLEMA
+- Copie a mensagem de ERRO e o final do arquivo acestep.log e mande para o Claude.
+- Falta de memória de vídeo: abra config.json e troque "usar_lm": true por false,
+  ou peça músicas mais curtas.
+
+DIREITOS
+- Use como referência só arquivos seus ou que você tem permissão para usar.
+- Não imite a voz de uma pessoa real sem autorização.
+- Antes de publicar, compare a música com as referências. O alarme de cópia do
+  programa ajuda, mas não é garantia legal.
+
+DESINSTALAR
+- Apague C:\FabricaMusica e C:\ACE-Step-1.5.
+- Ollama: Configurações > Aplicativos. Os modelos dele ficam em %USERPROFILE%\.ollama
+- O modelo CLAP fica em %USERPROFILE%\.cache\huggingface

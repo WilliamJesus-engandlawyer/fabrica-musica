@@ -1,0 +1,8 @@
+{
+  "name": "fabrica-musica",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test testes/fabrica.test.js" },
+  "dependencies": { "zod": "4.6.7" }
+}
